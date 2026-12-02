@@ -1,6 +1,6 @@
-# APEX Ensemble Signal — 2026-12-01 10:05 UTC
+# APEX Ensemble Signal — 2026-12-02 16:58 UTC
 
-Tournament-validated ensemble (out-of-sample: avg week +0.23%, 57% positive weeks, CAGR 11.2%, max DD -24%). Data through **2026-11-30**.
+Tournament-validated ensemble (out-of-sample: avg week +0.23%, 57% positive weeks, CAGR 11.2%, max DD -24%). Data through **2026-12-02**.
 
 ## Components
 
@@ -8,7 +8,7 @@ Tournament-validated ensemble (out-of-sample: avg week +0.23%, 57% positive week
 |---|---|---|
 | `rotation:aggressive 63/top2` | 20% | IEF 100% |
 | `swing:ma_cross:SSO` | 20% | **FLAT** SSO |
-| `rotation:core blend/top3` | 20% | SPY 33%, IEF 33%, VNQ 33% |
+| `rotation:core blend/top3` | 20% | SPY 33%, VNQ 33%, IEF 33% |
 | `swing:tsmom:QQQ` | 20% | **FLAT** QQQ |
 | `swing:tsmom:SHY` | 20% | **LONG** SHY |
 
