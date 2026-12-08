@@ -1,6 +1,6 @@
-# Wealth-Builder Allocation — 2026-12-01 00:40 UTC
+# Wealth-Builder Allocation — 2026-12-08 00:59 UTC
 
-Config: `aggressive` universe, lookback=63, top 2, trend filter ON, defensive IEF, rebalanced every month. Data through **2026-11-30**.
+Config: `aggressive` universe, lookback=63, top 2, trend filter ON, defensive IEF, rebalanced every month. Data through **2026-12-07**.
 
 ## Current target allocation
 
@@ -14,12 +14,12 @@ Put this week's contribution into the targets above. Rebalance the whole account
 
 | Asset | Momentum | Above 10-mo SMA |
 |---|---|---|
-| QQQ | -8.1% | NO |
-| SSO | -10.6% | NO |
-| UPRO | -17.2% | NO |
-| GLD | -18.7% | NO |
-| BTC | -23.8% | NO |
-| TQQQ | -29.8% | NO |
+| QQQ | -10.2% | NO |
+| SSO | -13.1% | NO |
+| GLD | -13.3% | NO |
+| UPRO | -20.6% | NO |
+| TQQQ | -34.7% | NO |
+| BTC | -42.2% | NO |
 
 Backtest evidence: `results/PORTFOLIO_REPORT.md` (out-of-sample CAGR 21.0%, max drawdown -54%).
 
