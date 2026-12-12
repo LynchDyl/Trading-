@@ -1,4 +1,4 @@
-# TJR Setups — 2026-12-11 07:15 UTC
+# TJR Setups — 2026-12-12 07:12 UTC
 
 > ⚠️ **PAPER TRADING ONLY.** The backtest found no positive expectancy for this pattern after costs (see `results/TJR_REPORT.md`). Track it, don't fund it.
 
@@ -6,8 +6,12 @@ Rules: `{'liq': 'both', 'window_end': '11:30', 'fvg_entry': 'edge', 'allow_short
 
 | Symbol | Side | Setup time (ET) | Entry | Stop | Target (2R) | Risk % | Paper position £ | Last |
 |---|---|---|---|---|---|---|---|---|
-| **DIS** | LONG | 10:55:00 | 132.24 | 131.88 | 132.98 | 0.28% | £100.00 | 132.44 |
-| **GM** | LONG | 13:00:00 | 81.54 | 80.77 | 83.10 | 0.95% | £100.00 | 81.69 |
-| **CVX** | LONG | 11:25:00 | 210.83 | 210.19 | 212.11 | 0.30% | £100.00 | 210.06 |
+| **GLD** | LONG | 11:45:00 | 339.64 | 337.42 | 344.08 | 0.65% | £100.00 | 340.74 |
+| **MSFT** | LONG | 11:35:00 | 441.80 | 440.83 | 443.74 | 0.22% | £100.00 | 439.75 |
+| **COIN** | LONG | 11:45:00 | 98.24 | 97.05 | 100.60 | 1.21% | £82.90 | 97.52 |
+| **MSTR** | LONG | 10:40:00 | 61.51 | 60.50 | 63.53 | 1.64% | £60.90 | 60.17 |
+| **CRM** | LONG | 11:05:00 | 167.33 | 166.60 | 168.79 | 0.44% | £100.00 | 164.59 |
+| **UBER** | LONG | 11:00:00 | 60.38 | 59.90 | 61.33 | 0.79% | £100.00 | 60.38 |
+| **CAT** | LONG | 10:35:00 | 532.55 | 528.67 | 540.30 | 0.73% | £100.00 | 529.87 |
 
 *Automated research output — not financial advice.*
