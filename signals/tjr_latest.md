@@ -1,4 +1,4 @@
-# TJR Setups — 2026-12-17 19:15 UTC
+# TJR Setups — 2026-12-18 19:13 UTC
 
 > ⚠️ **PAPER TRADING ONLY.** The backtest found no positive expectancy for this pattern after costs (see `results/TJR_REPORT.md`). Track it, don't fund it.
 
@@ -6,8 +6,8 @@ Rules: `{'liq': 'both', 'window_end': '11:30', 'fvg_entry': 'edge', 'allow_short
 
 | Symbol | Side | Setup time (ET) | Entry | Stop | Target (2R) | Risk % | Paper position £ | Last |
 |---|---|---|---|---|---|---|---|---|
-| **GLD** | LONG | 11:25:00 | 336.45 | 335.23 | 338.90 | 0.36% | £100.00 | 339.75 |
-| **SHOP** | LONG | 11:20:00 | 165.09 | 163.78 | 167.71 | 0.79% | £100.00 | 165.98 |
-| **MCD** | LONG | 10:45:00 | 277.82 | 276.88 | 279.70 | 0.34% | £100.00 | 278.49 |
+| **MSTR** | LONG | 11:00:00 | 57.15 | 56.36 | 58.73 | 1.38% | £72.40 | 58.83 |
+| **MU** | LONG | 10:55:00 | 775.00 | 767.60 | 789.80 | 0.95% | £100.00 | 805.68 |
+| **ORCL** | LONG | 12:30:00 | 119.95 | 118.64 | 122.57 | 1.09% | £91.57 | 120.19 |
 
 *Automated research output — not financial advice.*
