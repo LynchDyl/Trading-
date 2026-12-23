@@ -1,8 +1,8 @@
-# Trading Signals — 2026-12-22 02:49 UTC
+# Trading Signals — 2026-12-23 01:36 UTC
 
 | Instrument | Data date | Signal | Position | Close | Stop (2×ATR) | RSI(2) | 200d trend | Strategy |
 |---|---|---|---|---|---|---|---|---|
-| **GOLD** | 2026-12-21 | **STAY FLAT** | FLAT | 3629.5 | — | 22.9 | DOWN | `tsmom` |
+| **GOLD** | 2026-12-22 | **STAY FLAT** | FLAT | 3615.5 | — | 17.7 | DOWN | `tsmom` |
 | **NVDA** | 2026-12-21 | **HOLD LONG** | LONG | 141.44 | 123.1 | 92.9 | DOWN | `donchian_breakout` |
 | **TSLA** | 2026-12-21 | **STAY FLAT** | FLAT | 391.54 | — | 84.7 | UP | `ma_cross` |
 
