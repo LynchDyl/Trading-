@@ -1,4 +1,4 @@
-# TJR Setups — 2026-12-24 20:12 UTC
+# TJR Setups — 2026-12-25 20:03 UTC
 
 > ⚠️ **PAPER TRADING ONLY.** The backtest found no positive expectancy for this pattern after costs (see `results/TJR_REPORT.md`). Track it, don't fund it.
 
