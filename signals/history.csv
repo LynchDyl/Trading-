@@ -347,3 +347,6 @@ TSLA,2026-12-23,ma_cross,STAY FLAT,FLAT,394.02,17.11,,90.4,UP,0.702,"{""fast"": 
 GOLD,2026-12-24,tsmom,STAY FLAT,FLAT,3646.7,97.05,,67.6,DOWN,0.596,"{""lookback"": 60, ""trend_n"": 0, ""allow_short"": false}"
 NVDA,2026-12-24,donchian_breakout,HOLD LONG,LONG,141.83,8.58,124.66,73.7,DOWN,0.83,"{""entry_n"": 10, ""exit_n"": 5, ""allow_short"": false}"
 TSLA,2026-12-24,ma_cross,STAY FLAT,FLAT,393.52,16.35,,77.2,UP,0.702,"{""fast"": 10, ""slow"": 20, ""use_ema"": false, ""allow_short"": false}"
+GOLD,2026-12-28,tsmom,STAY FLAT,FLAT,3623.8,93.06,,36.9,DOWN,0.596,"{""lookback"": 60, ""trend_n"": 0, ""allow_short"": false}"
+NVDA,2026-12-28,donchian_breakout,HOLD LONG,LONG,141.85,8.3,125.25,73.9,DOWN,0.83,"{""entry_n"": 10, ""exit_n"": 5, ""allow_short"": false}"
+TSLA,2026-12-28,ma_cross,STAY FLAT,FLAT,385.83,16.16,,14.0,UP,0.702,"{""fast"": 10, ""slow"": 20, ""use_ema"": false, ""allow_short"": false}"
