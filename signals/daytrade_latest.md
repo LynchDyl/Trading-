@@ -1,10 +1,10 @@
-# Day-Trade Signals — 2026-12-29 21:29 UTC
+# Day-Trade Signals — 2026-12-30 20:52 UTC
 
 Strategy: `orb` {'range_mins': 15, 'stop_mode': 'half', 'allow_short': False, 'rvol_min': 1.5} — every order is a 2:1 reward:risk bracket, flat by 15:55 ET. Sized for a £30 account risking 1.5% per trade (fractional shares).
 
 | Symbol | Side | Status | Entry | Stop | Target (2R) | Risk % | Position £ | Last |
 |---|---|---|---|---|---|---|---|---|
-| **NIO** | LONG | ARMED | 2.71 | 2.68 | 2.78 | 1.29% | £30.00 | 2.53 |
+| **MU** | LONG | ARMED | 720.25 | 714.48 | 731.80 | 0.80% | £30.00 | 697.48 |
 
 1 setups. TRIGGERED = already through the entry level; ARMED = stage a stop-entry order at the level. One position at a time on a small account — prefer the first TRIGGERED signal.
 
