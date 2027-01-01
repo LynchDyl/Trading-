@@ -1,6 +1,6 @@
-# APEX Ensemble Signal — 2026-12-31 01:51 UTC
+# APEX Ensemble Signal — 2027-01-01 02:00 UTC
 
-Tournament-validated ensemble (out-of-sample: avg week +0.23%, 57% positive weeks, CAGR 11.2%, max DD -24%). Data through **2026-12-29**.
+Tournament-validated ensemble (out-of-sample: avg week +0.23%, 57% positive weeks, CAGR 11.2%, max DD -24%). Data through **2026-12-30**.
 
 ## Components
 
